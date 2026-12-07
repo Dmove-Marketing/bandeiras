@@ -37,7 +37,7 @@
 .hero__conteudo .eyebrow{justify-content:center}
 .hero__titulo{font-family:var(--fonte-titulo);font-weight:900;text-transform:uppercase;font-size:clamp(2.1rem,3.6vw,3.8rem);line-height:.98;letter-spacing:-.01em}
 .hero__titulo .linha{display:block;overflow:hidden;padding-bottom:.05em}
-.hero__titulo .linha > span{display:block;white-space:nowrap}
+.hero__titulo .linha > span{display:block;text-wrap:balance}
 
 .hero__acao{margin-top:28px;display:flex;justify-content:center}
 
@@ -240,6 +240,8 @@ html:not(.js) .abas__painel + .abas__painel{margin-top:48px}
 .contato__texto{grid-column:1 / span 5;display:grid;gap:26px;position:sticky;top:40px}
 .formulario{grid-column:7 / span 6;background:var(--cor-bone);color:var(--cor-texto);padding:clamp(28px,4vw,48px)}
 .formulario .btn{grid-column:1 / -1;width:100%;min-height:58px;font-size:.85rem;margin-top:4px}
+.orcamento__coluna{display:grid;gap:32px;max-width:820px;text-align:center}
+.orcamento .formulario{grid-column:auto;text-align:left}
 
 
 

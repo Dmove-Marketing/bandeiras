@@ -8,10 +8,12 @@ interface Props {
   id: string;
   tipos?: { value: string; label: string }[];
   botao?: string;
+  /** data-form-id próprio quando a página tem mais de um formulário: o GTM lê os campos por ele. O n8n segue recebendo o id do config. */
+  formId?: string;
 }
 
-const { id, tipos, botao = 'Solicitar Orçamento' } = Astro.props;
 const form = config.forms['lead-form'];
+const { id, tipos, botao = 'Solicitar Orçamento', formId = form.id } = Astro.props;
 const campos = getPreset(form.preset).map((c) =>
   tipos && c.name === 'tipo_evento' ? { ...c, options: [c.options![0], ...tipos] } : c,
 );
@@ -23,7 +25,8 @@ const autocompletar: Record<string, string> = { nome: 'name', telefone: 'tel', e
   class="form-captacao"
   method="post"
   novalidate
-  data-form-id={form.id}
+  data-form-id={formId}
+  data-lead-id={form.id}
   data-project={config.project_slug}
   data-submit-url={form.webhooks[0]}
   data-redirect={form.redirect_on_success}
