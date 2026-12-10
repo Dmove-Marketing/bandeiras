@@ -42,7 +42,10 @@ import '../styles/form.css';
     <div class="wrap"><a class="hero__logo" href="#topo"><img width="720" height="107" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-logo-bandeiras-branco.webp" alt="Bandeiras Empresarial"></a></div>
   </div>
   <div class="hero__midia">
-    <img width="1920" height="1080" src="/images/hero/bandeiras-corporativo-hero-salao-v2.webp?v=2" alt="Salão do Bandeiras Empresarial montado para evento corporativo, com telão de LED, mesas e cadeiras" fetchpriority="high" decoding="async">
+    <picture>
+      <source media="(max-width:719px)" width="1080" height="1920" srcset="/images/hero/bandeiras-corporativo-hero-salao-mobile.webp">
+      <img width="1920" height="1080" src="/images/hero/bandeiras-corporativo-hero-salao-v2.webp?v=2" alt="Salão do Bandeiras Empresarial montado para evento corporativo, com telão de LED, mesas e cadeiras" fetchpriority="high" decoding="async">
+    </picture>
   </div>
   <div class="wrap hero__conteudo">
     <p class="eyebrow eyebrow--claro" data-hero>Eventos Corporativos • Região de Sorocaba</p>
@@ -582,6 +585,7 @@ import '../styles/form.css';
 </script>
 
 <style is:global>
-  /* V2: no celular, enquadra telão e mesas (era 58%) */
-  @media (max-width:719px){.hero--v2 .hero__midia img{object-position:30% 50%}}
+  .hero--v2 .hero__midia picture{display:block;width:100%;height:100%}
+  /* V2: no celular entra a foto vertical própria; centralizada */
+  @media (max-width:719px){.hero--v2 .hero__midia img{object-position:50% 50%}}
 </style>
