@@ -26,6 +26,7 @@
    ========================================================================= */
 .hero{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:max(680px,100vh);min-height:max(680px,100svh);color:var(--cor-texto-claro);background:var(--cor-grafite);overflow:hidden;isolation:isolate}
 .hero__midia{position:absolute;inset:0;z-index:-1}
+.hero__midia picture{display:block;width:100%;height:100%}
 .hero__midia img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
 .hero__midia::after{content:"";position:absolute;inset:0;background:
   radial-gradient(120% 90% at 50% 30%,rgba(0,0,0,0) 40%,rgba(0,0,0,.45) 100%),
@@ -39,7 +40,8 @@
 .hero__titulo .linha{display:block;overflow:hidden;padding-bottom:.05em}
 .hero__titulo .linha > span{display:block;text-wrap:balance}
 
-.hero__acao{margin-top:28px;display:flex;justify-content:center}
+.hero__sub{margin-top:18px;font-size:clamp(1rem,1.35vw,1.3rem);font-weight:500;letter-spacing:.01em;color:var(--cor-texto-claro);opacity:.92;text-wrap:balance}
+.hero__acao{margin-top:24px;display:flex;justify-content:center}
 
 /* =========================================================================
    Autoridade (faixa terracota)
@@ -280,7 +282,7 @@ html:not(.js) .abas__painel + .abas__painel{margin-top:48px}
   .hero__conteudo{padding-top:130px;padding-bottom:28px}
   .hero{min-height:max(600px,100vh);min-height:max(600px,100svh)}
   /* Hero: mais foto à mostra; o escurecido fica só no topo (logo) e atrás do texto */
-  .hero__midia img{object-position:58% 50%}
+  .hero__midia img{object-position:50% 50%} /* foto vertical própria no celular */
   .hero__midia::after{background:linear-gradient(180deg,rgba(18,16,14,.5) 0%,rgba(18,16,14,0) 16%,rgba(18,16,14,0) 50%,rgba(18,16,14,.72) 68%,rgba(18,16,14,.94) 100%)}
   .hero__acao .btn{width:100%}
   .hero__titulo{font-size:1.75rem}

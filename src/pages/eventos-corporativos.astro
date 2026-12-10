@@ -40,7 +40,10 @@ import '../styles/form.css';
     <div class="wrap"><a class="hero__logo" href="#topo"><img width="720" height="107" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-logo-bandeiras-branco.webp" alt="Bandeiras Empresarial"></a></div>
   </div>
   <div class="hero__midia">
-    <img width="1920" height="1080" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-hero-fachada.webp" alt="Fachada do Bandeiras Empresarial ao entardecer, na Av. Ireno da Silva Venâncio, 199, em Votorantim" fetchpriority="high" decoding="async">
+    <picture>
+      <source media="(max-width:719px)" width="1080" height="1920" srcset="/images/hero/bandeiras-corporativo-hero-salao-mobile.webp?v=3">
+      <img width="1920" height="1080" src="/images/hero/bandeiras-corporativo-hero-salao-v2.webp?v=2" alt="Salão do Bandeiras Empresarial montado para evento corporativo, com telão de LED, mesas e cadeiras" fetchpriority="high" decoding="async">
+    </picture>
   </div>
   <div class="wrap hero__conteudo">
     <p class="eyebrow eyebrow--claro" data-hero>Eventos Corporativos • Região de Sorocaba</p>
@@ -48,6 +51,7 @@ import '../styles/form.css';
       <span class="linha"><span data-hero-linha>Espaço para eventos corporativos</span></span>
       <span class="linha"><span class="fecho" data-hero-linha>na região de Sorocaba</span></span>
     </h1>
+    <p class="hero__sub" data-hero>Auditório 250, LED 11 m, 50 a 600 pessoas</p>
     <div class="hero__acao" data-hero>
       <a class="btn btn--primario" href="#orcamento">Solicite seu orçamento</a>
     </div>
