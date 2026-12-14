@@ -12,6 +12,8 @@ interface Props {
   showEmpresaField?: boolean;
   /** Opções de "Tipo de evento" (padrão: todas de lead-payload) */
   tipoOptions?: { value: string; label: string }[];
+  /** Primeira mensagem da conversa */
+  saudacao?: string;
 }
 
 const {
@@ -22,6 +24,7 @@ const {
   project = config.project_slug || 'landing-page',
   showEmpresaField = false,
   tipoOptions = tipoEventoOptions,
+  saudacao,
 } = Astro.props;
 
 // Roteiro da conversa: uma pergunta por campo (estilo Captura Web / Voe)
@@ -38,7 +41,7 @@ const fields = [
 ];
 
 const introMessages = [
-  `Olá! 👋 Bem-vindo(a) à ${displayName}.`,
+  saudacao || `Olá! 👋 Bem-vindo(a) à ${displayName}.`,
   'Vou te fazer algumas perguntas rápidas para preparar o seu orçamento, tudo bem?',
 ];
 ---

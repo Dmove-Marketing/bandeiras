@@ -1,0 +1,53 @@
+/* Marca WTC Votorantim (usada na /bio). Cores e regras do manual WTCA.
+   Fontes: Libre Franklin (no estilo News Gothic do logo) e Open Sans (manual).
+   Quando houver o kit do Adobe Fonts, basta trocar --fonte-titulo / --fonte-texto. */
+html:root{
+  --wtc-preto:#000000;
+  --wtc-laranja:#E4580A;
+  --wtc-cinza:#ECECEF;
+  --fonte-titulo:"Libre Franklin","Arial Narrow",Arial,sans-serif;
+  --fonte-texto:"Open Sans",system-ui,"Segoe UI",Arial,sans-serif;
+  --fonte-dados:"Open Sans",system-ui,"Segoe UI",Arial,sans-serif;
+  --font-display:var(--fonte-titulo);
+  --font-body:var(--fonte-texto);
+  --cor-bone:#FFFFFF;
+  --cor-cinza:#A9A9AB;
+  --cor-grafite:var(--wtc-preto);
+  --cor-grafite-fundo:var(--wtc-preto);
+  --cor-terracota:var(--wtc-laranja);
+  --cor-terracota-luz:var(--wtc-laranja);
+  --cor-texto:#1B1B1F;
+  --cor-texto-suave:#55555C;
+  --cor-texto-claro:#FFFFFF;
+  --cor-texto-claro-suave:rgba(255,255,255,.82);
+}
+body{background:#fff}
+.wtc{color:var(--cor-texto);background:#fff}
+.wtc__capa{position:relative}
+.wtc__capa::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#000 0%,rgba(0,0,0,.82) 16%,rgba(0,0,0,.45) 32%,rgba(0,0,0,0) 54%);pointer-events:none}
+.wtc__foto{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:62% 50%}
+.wtc__logo{position:absolute;z-index:1;top:max(32px,env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);width:min(300px,calc(100% - 2 * var(--gutter)));height:auto}
+.wtc__conteudo{display:grid;justify-items:center;gap:24px;width:100%;max-width:560px;margin-inline:auto;padding:40px var(--gutter) 56px;text-align:center}
+.wtc__titulo{font-family:var(--fonte-titulo);font-weight:500;font-size:clamp(2rem,1.3rem + 3vw,2.9rem);line-height:1.05;color:var(--wtc-preto)}
+.wtc__titulo span{display:block;font-weight:700;color:var(--wtc-laranja)}
+.wtc__texto{font-size:1.05rem;line-height:1.55;text-wrap:balance}
+.wtc .titulo{font-weight:700;font-size:clamp(1.8rem,1.4rem + 1.6vw,2.4rem);color:var(--wtc-preto)}
+.wtc .btn{font-weight:700;font-size:.95rem}
+.wtc .bio__redes{display:flex;justify-content:center;gap:14px}
+.wtc .bio__rede{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;border:1.5px solid var(--wtc-preto);color:var(--wtc-preto);transition:background-color .3s var(--ease),border-color .3s var(--ease),color .3s var(--ease)}
+.wtc .bio__rede svg{width:24px;height:24px}
+.wtc .bio__link{display:flex;align-items:center;gap:16px;width:100%;min-height:60px;padding:14px 20px;border:1.5px solid var(--wtc-preto);color:var(--wtc-preto);text-align:left;transition:background-color .3s var(--ease),color .3s var(--ease)}
+.wtc .bio__link svg{flex:none;width:24px;height:24px}
+.wtc .bio__link-texto{display:grid;gap:2px}
+.wtc .bio__link strong{font-family:var(--fonte-titulo);font-size:1rem;letter-spacing:.06em;text-transform:uppercase}
+.wtc .bio__link small{font-size:.78rem;line-height:1.35}
+.wtc .bio__rede:hover,.wtc .bio__rede:focus-visible,.wtc .bio__link:hover,.wtc .bio__link:focus-visible{background:var(--wtc-preto);border-color:var(--wtc-preto);color:#fff}
+.wtc .bio__form{display:grid;gap:24px;width:100%;margin-top:12px;padding:clamp(24px,5vw,40px);background:var(--wtc-cinza);text-align:left}
+.wtc .bio__form .titulo{text-align:center}
+@media (min-width:960px){
+  .wtc{display:grid;grid-template-columns:1fr 1fr;align-items:start}
+  .wtc__capa{position:sticky;top:0}
+  .wtc__foto{aspect-ratio:auto;height:100svh;min-height:520px}
+  .wtc__logo{top:48px}
+  .wtc__conteudo{padding-block:64px}
+}

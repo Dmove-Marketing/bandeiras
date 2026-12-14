@@ -3,16 +3,29 @@
 import '../styles/rodape.css';
 
 const CDN = 'https://media.dmove.com.br/clients';
+
+interface Props {
+  /** Logo branco e nome da marca (padrão: Bandeiras Empresarial) */
+  logo?: { src: string; width: number; height: number };
+  nome?: string;
+  /** false esconde a linha "Eventos Corporativos • Região de Sorocaba" */
+  local?: boolean;
+}
+const {
+  logo = { src: `${CDN}/bandeiras/photos/bandeiras-corporativo-logo-bandeiras-branco.webp`, width: 720, height: 107 },
+  nome = 'Bandeiras Empresarial',
+  local = true,
+} = Astro.props;
 ---
 
 <footer class="rodape" id="rodape">
   <div class="wrap">
     <div class="rodape__marca">
-      <img width="720" height="107" src={`${CDN}/bandeiras/photos/bandeiras-corporativo-logo-bandeiras-branco.webp`} alt="Bandeiras Empresarial" loading="lazy" decoding="async" />
+      <img width={logo.width} height={logo.height} src={logo.src} alt={nome} loading="lazy" decoding="async" />
     </div>
     <div class="rodape__base">
-      <span>© 2026 Bandeiras Empresarial</span>
-      <span>Eventos Corporativos • Região de Sorocaba</span>
+      <span>© 2026 {nome}</span>
+      {local && <span>Eventos Corporativos • Região de Sorocaba</span>}
     </div>
     <div class="rodape__dev">
       <span>Desenvolvido por:</span>

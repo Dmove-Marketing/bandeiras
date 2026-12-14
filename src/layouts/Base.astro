@@ -35,6 +35,12 @@ interface Props {
   whatsAppShowEmpresaField?: boolean;
   /** Opções de "Tipo de evento" do popup WhatsApp (padrão: todas) — use as mesmas do formulário da página */
   whatsAppTipoOptions?: { value: string; label: string }[];
+  /** Nome, avatar e saudação do popup WhatsApp (padrão: config.json) */
+  whatsAppDisplayName?: string;
+  whatsAppAvatar?: string;
+  whatsAppSaudacao?: string;
+  /** Favicon SVG próprio da página (padrão: /images/icone.png) */
+  faviconSvg?: string;
   /** Oculta o widget de WhatsApp (ex.: home de triagem, que só roteia) */
   hideWhatsApp?: boolean;
 }
@@ -52,6 +58,10 @@ const {
   whatsAppShowEmpresaField = false,
   whatsAppTipoOptions,
   hideWhatsApp = false,
+  whatsAppDisplayName,
+  whatsAppAvatar,
+  whatsAppSaudacao,
+  faviconSvg,
 } = Astro.props;
 
 import config from '../../config.json';
@@ -120,9 +130,15 @@ const defaultJsonLd = {
     <meta property="og:locale" content="pt_BR" />
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/images/icone.png" />
-    <link rel="shortcut icon" href="/images/icone.png" />
-    <link rel="apple-touch-icon" href="/images/icone.png" />
+    {faviconSvg ? (
+      <link rel="icon" type="image/svg+xml" href={faviconSvg} />
+    ) : (
+      <>
+        <link rel="icon" type="image/png" href="/images/icone.png" />
+        <link rel="shortcut icon" href="/images/icone.png" />
+        <link rel="apple-touch-icon" href="/images/icone.png" />
+      </>
+    )}
 
     <!-- GTM Head -->
     {trackingEnabled && gtmId && <GTMHead gtmId={gtmId} />}
@@ -146,7 +162,7 @@ const defaultJsonLd = {
     <slot />
 
     <!-- WhatsApp Flutuante — configurar em config.json > whatsapp -->
-    {!hideWhatsApp && <WhatsAppWidget showEmpresaField={whatsAppShowEmpresaField} tipoOptions={whatsAppTipoOptions} />}
+    {!hideWhatsApp && <WhatsAppWidget showEmpresaField={whatsAppShowEmpresaField} tipoOptions={whatsAppTipoOptions} displayName={whatsAppDisplayName} avatar={whatsAppAvatar} saudacao={whatsAppSaudacao} />}
 
     <!-- Scripts adicionais -->
     <slot name="scripts" />
