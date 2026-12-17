@@ -1,0 +1,56 @@
+/* =========================================================================
+   LP /eventos-corporativos com a marca WTC Votorantim (dez/2026).
+   Camada por cima do bandeiras-base.css + eventos-corporativos.css, depois do wtc.css
+   (que já troca as cores e as fontes). Mesma cara da /bio: fundo branco, cinza-claro
+   do manual nas faixas alternadas, preto nas faixas escuras e laranja #E4580A de destaque.
+   ========================================================================= */
+html:root{
+  --cor-bone:#FFFFFF;                 /* fundo principal */
+  --cor-bege:var(--wtc-cinza);        /* fundo alternado (#ECECEF do manual) */
+  --cor-cinza:#A9A9AB;                /* fios, campos e fundos de foto */
+  --cor-linha:rgba(0,0,0,.14);
+  --cor-linha-clara:rgba(255,255,255,.2);
+}
+
+/* Libre Franklin tem 500 e 700: os pesos 900 da Nexa viram 700 */
+.titulo,.hero__titulo,.autoridade__item,.abas__nome,.abas__titulo,.diferencial p,.painel__nome,
+.nota-google__valor,.depoimento blockquote p::before,.depoimento__nome,.local__endereco a,
+.caixa__nome,.gastro__nome,.btn{font-weight:700}
+h1,h2,h3,h4,h5,h6{font-family:var(--fonte-titulo)}
+
+/* Sombreado das fotos em preto neutro (antes era marrom-quente da Bandeiras) */
+.hero__midia::after{background:
+  radial-gradient(120% 90% at 50% 30%,rgba(0,0,0,0) 40%,rgba(0,0,0,.45) 100%),
+  linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 20%,rgba(0,0,0,.08) 42%,rgba(0,0,0,.76) 72%,rgba(0,0,0,.94) 100%)}
+@media (max-width:719px){
+  .hero__midia::after{background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,0) 16%,rgba(0,0,0,0) 50%,rgba(0,0,0,.72) 68%,rgba(0,0,0,.94) 100%)}
+}
+.painel figure::after{background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.1) 40%,rgba(0,0,0,.88) 100%)}
+.painel:not(.is-ativo) figure::after{background-color:rgba(0,0,0,.25)}
+.lightbox,.lightbox::backdrop{background:rgba(0,0,0,.96)}
+.lightbox button{border-color:rgba(255,255,255,.6)}
+
+/* Fios e caixas sobre fundo preto */
+.autoridade__item + .autoridade__item{border-left-color:rgba(255,255,255,.32)}
+@media (max-width:719px){.autoridade__item + .autoridade__item{border-top-color:rgba(255,255,255,.32)}}
+.caixa:hover{background:rgba(255,255,255,.04)}
+
+/* Cartões de depoimento brancos sobre o cinza-claro */
+.depoimento:hover{box-shadow:0 18px 40px rgba(0,0,0,.08)}
+
+/* Formulário: foco em laranja */
+.campo input:focus,.campo textarea:focus,.campo select:focus{box-shadow:0 0 0 3px rgba(228,88,10,.2)}
+
+/* Logo WTC no topo: maior que o da Bandeiras, porque o texto do logo é miúdo */
+.hero__logo{width:clamp(220px,18vw,280px)}
+@media (max-width:719px){.hero__logo{width:200px}}
+
+/* Entrelinha dos títulos: a Libre Franklin tem acentos mais altos que a Nexa */
+.titulo{line-height:1.02}
+.hero__titulo{line-height:1.04}
+/* a "máscara" de cada linha do título cortava o til de REGIÃO: abre espaço em cima */
+.hero__titulo .linha{padding-top:.12em;margin-top:-.12em}
+
+/* Títulos e subtítulos sem caixa alta (pedido da Tami, 17/12/2026).
+   Botões, etiquetas (eyebrow), abas e a faixa laranja continuam em caixa alta. */
+.titulo,.hero__titulo,.abas__titulo,.gastro__nome,.painel__nome,.caixa__nome{text-transform:none;letter-spacing:-.01em}

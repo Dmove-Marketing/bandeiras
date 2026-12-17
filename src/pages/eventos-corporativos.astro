@@ -8,21 +8,30 @@ import { tipoEventoOptionsCorporativo } from '../scripts/form-presets';
 import '../styles/bandeiras-base.css';
 import '../styles/eventos-corporativos.css';
 import '../styles/form.css';
+import '../styles/wtc.css';
+import '../styles/wtc-lp.css';
+
+// Marca WTC Votorantim (antes WTC Votorantim), igual à /bio
+const logo = { src: '/images/wtc/wtc-votorantim-horizontal-branco.svg?v=2', width: 780, height: 107 };
+const marca = 'World Trade Center Votorantim';
 ---
 
 <Base
-  title="Eventos corporativos em Votorantim | Bandeiras Empresarial"
+  title="Eventos corporativos em Votorantim | World Trade Center Votorantim"
   description="Um ecossistema que conecta empresas, pessoas e experiências. Auditório, salas de treinamento, Espaço Motor, Espaço Arena e Pista de Drift em 100 mil m² em Votorantim, região de Sorocaba. Solicite orçamento."
   ogImage="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-hero-fachada.webp"
   canonical="https://eventos.bandeirasempresarial.com.br/eventos-corporativos/"
   whatsAppShowEmpresaField={true}
   whatsAppTipoOptions={tipoEventoOptionsCorporativo}
+  faviconSvg="/images/wtc/wtc-votorantim-avatar.svg"
+  whatsAppDisplayName="WTC Votorantim"
+  whatsAppAvatar="/images/wtc/wtc-votorantim-avatar.svg"
+  whatsAppSaudacao="Olá! 👋 Bem-vindo(a) ao World Trade Center Votorantim."
 >
 <Fragment slot="head">
-  <link rel="preload" href="/fonts/Nexa-Heavy.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&family=Roboto:wght@400;500;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;700&family=Open+Sans:wght@400;600;700&display=swap" />
   <script is:inline>
     /* "js": recursos que dependem de script. "js-anim": animações de entrada, só sem pedido de movimento reduzido. */
     document.documentElement.classList.add('js');
@@ -37,12 +46,12 @@ import '../styles/form.css';
 <!-- ===================== HERO ===================== -->
 <section class="hero" id="topo">
   <div class="hero__topo">
-    <div class="wrap"><a class="hero__logo" href="#topo"><img width="720" height="107" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-logo-bandeiras-branco.webp" alt="Bandeiras Empresarial"></a></div>
+    <div class="wrap"><a class="hero__logo" href="#topo"><img width={logo.width} height={logo.height} src={logo.src} alt={marca}></a></div>
   </div>
   <div class="hero__midia">
     <picture>
       <source media="(max-width:719px)" width="1080" height="1920" srcset="/images/hero/bandeiras-corporativo-hero-salao-mobile.webp?v=3">
-      <img width="1920" height="1080" src="/images/hero/bandeiras-corporativo-hero-salao-v2.webp?v=2" alt="Salão do Bandeiras Empresarial montado para evento corporativo, com telão de LED, mesas e cadeiras" fetchpriority="high" decoding="async">
+      <img width="1920" height="1080" src="/images/hero/bandeiras-corporativo-hero-salao-v2.webp?v=2" alt="Salão do WTC Votorantim montado para evento corporativo, com telão de LED, mesas e cadeiras" fetchpriority="high" decoding="async">
     </picture>
   </div>
   <div class="wrap hero__conteudo">
@@ -69,7 +78,7 @@ import '../styles/form.css';
 </section>
 
 <!-- ===================== AUTORIDADE ===================== -->
-<section class="autoridade" id="autoridade" aria-label="Destaques do Bandeiras Empresarial">
+<section class="autoridade" id="autoridade" aria-label="Destaques do WTC Votorantim">
   <div class="wrap autoridade__grade">
     <p class="autoridade__item">Estrutura versátil</p>
     <p class="autoridade__item"><span><span data-contar="100">100</span> mil m²</span></p>
@@ -85,17 +94,17 @@ import '../styles/form.css';
       <h2 class="titulo">Tudo o que seu evento precisa. <span class="fecho">Em um lugar que oferece muito mais.</span></h2>
     </div>
     <div class="revelar" data-atraso="1">
-      <p class="texto">Um grande evento começa com o espaço certo. Mas ganha outra dimensão quando encontra novas possibilidades. No Bandeiras, diferentes ambientes permitem criar, combinar e transformar cada momento da programação — de grandes apresentações a encontros mais próximos, de ativações de marca a experiências que saem do convencional.</p>
+      <p class="texto">Um grande evento começa com o espaço certo. Mas ganha outra dimensão quando encontra novas possibilidades. No WTC Votorantim, diferentes ambientes permitem criar, combinar e transformar cada momento da programação — de grandes apresentações a encontros mais próximos, de ativações de marca a experiências que saem do convencional.</p>
       <p class="texto"><strong>Um só evento. Diferentes formas de surpreender, conectar e gerar negócios.</strong></p>
     </div>
   </div>
   <div class="video" id="video-conceito">
     <div class="video__moldura" data-expandir>
-      <video src="https://media.dmove.com.br/clients/bandeiras/videos/bandeiras-corporativo-conceito-360.mp4" poster="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-conceito-360-capa.webp" preload="none" playsinline controls aria-label="Vídeo de apresentação do Bandeiras Empresarial"></video>
+      <video src="https://media.dmove.com.br/clients/bandeiras/videos/bandeiras-corporativo-conceito-360.mp4" poster="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-conceito-360-capa.webp" preload="none" playsinline controls aria-label="Vídeo de apresentação do WTC Votorantim"></video>
       <div class="video__capa">
-        <img width="1600" height="900" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-conceito-360-capa.webp" alt="Vista aérea do complexo Bandeiras Empresarial, com galpões, estacionamento e a torre vermelha da marca" loading="lazy" decoding="async">
+        <img width="1600" height="900" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-conceito-360-capa.webp" alt="Vista aérea do complexo WTC Votorantim, com galpões, estacionamento e a torre vermelha" loading="lazy" decoding="async">
       </div>
-      <button class="video__play" type="button" aria-label="Assistir ao vídeo do Bandeiras Empresarial">
+      <button class="video__play" type="button" aria-label="Assistir ao vídeo do WTC Votorantim">
         <span class="video__icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5v19L21 12z" fill="currentColor"/></svg></span>
       </button>
     </div>
@@ -115,7 +124,7 @@ import '../styles/form.css';
       <div class="abas__lista" role="tablist" aria-label="Espaços">
         <button class="abas__aba" type="button" role="tab" id="aba-auditorio" aria-controls="auditorio" aria-selected="true" tabindex="0"><span class="abas__num">01</span><span class="abas__nome">Auditório</span></button>
         <button class="abas__aba" type="button" role="tab" id="aba-espaco-motor" aria-controls="espaco-motor" aria-selected="false" tabindex="-1"><span class="abas__num">02</span><span class="abas__nome">Espaço Motor</span></button>
-        <button class="abas__aba" type="button" role="tab" id="aba-hangar" aria-controls="hangar" aria-selected="false" tabindex="-1"><span class="abas__num">03</span><span class="abas__nome">Hangar</span></button>
+        <button class="abas__aba" type="button" role="tab" id="aba-hangar" aria-controls="hangar" aria-selected="false" tabindex="-1"><span class="abas__num">03</span><span class="abas__nome">WTC Hangar e Restaurante</span></button>
         <button class="abas__aba" type="button" role="tab" id="aba-espaco-arena" aria-controls="espaco-arena" aria-selected="false" tabindex="-1"><span class="abas__num">04</span><span class="abas__nome">Espaço Arena</span></button>
         <button class="abas__aba" type="button" role="tab" id="aba-pista-de-drift" aria-controls="pista-de-drift" aria-selected="false" tabindex="-1"><span class="abas__num">05</span><span class="abas__nome">Pista de Drift</span></button>
         <button class="abas__aba" type="button" role="tab" id="aba-salas-de-treinamento" aria-controls="salas-de-treinamento" aria-selected="false" tabindex="-1"><span class="abas__num">06</span><span class="abas__nome">Salas de treinamento</span></button>
@@ -150,30 +159,30 @@ import '../styles/form.css';
         </div>
       </div>
       <div class="abas__painel" role="tabpanel" id="hangar" aria-labelledby="aba-hangar" hidden>
-        <button class="abas__foto" type="button" aria-label="Ampliar foto: Hangar"><img width="1672" height="941" src="https://media.dmove.com.br/clients/bandeiras/photos/20B268B3-4E10-4F50-9CA7-A855CA0C07BE.PNG.webp" alt="Hangar do Bandeiras Empresarial preparado para evento" loading="lazy" decoding="async"><span class="abas__lupa" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span></button>
+        <button class="abas__foto" type="button" aria-label="Ampliar foto: WTC Hangar e Restaurante"><img width="1672" height="941" src="https://media.dmove.com.br/clients/bandeiras/photos/20B268B3-4E10-4F50-9CA7-A855CA0C07BE.PNG.webp" alt="Hangar do WTC Votorantim preparado para evento" loading="lazy" decoding="async"><span class="abas__lupa" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span></button>
         <div class="abas__info">
           <p class="abas__contagem">03 / 07</p>
-          <h3 class="abas__titulo">Hangar</h3>
+          <h3 class="abas__titulo">WTC Hangar e Restaurante</h3>
           <p class="abas__texto">Um espaço amplo e versátil para eventos corporativos, ideal para convenções, lançamentos, exposições, ativações de marca e grandes encontros empresariais.</p>
           <div class="abas__miniaturas" style="--colunas:6">
-          <button class="abas__mini is-ativa" type="button" data-i="0"><img width="1672" height="941" src="https://media.dmove.com.br/clients/bandeiras/photos/20B268B3-4E10-4F50-9CA7-A855CA0C07BE.PNG.webp" alt="Hangar do Bandeiras Empresarial preparado para evento" loading="lazy" decoding="async"></button>
-          <button class="abas__mini" type="button" data-i="1"><img width="1672" height="941" src="https://media.dmove.com.br/clients/bandeiras/photos/849C70FA-D39B-451E-B8F2-E58C8BE6B9F6.PNG.webp" alt="Hangar do Bandeiras Empresarial com montagem para evento corporativo" loading="lazy" decoding="async"></button>
-          <button class="abas__mini" type="button" data-i="2"><img width="1672" height="941" src="https://media.dmove.com.br/clients/bandeiras/photos/EE2FC11C-7D31-4448-A09B-44C7F22439A7.PNG.webp" alt="Ambiente amplo do Hangar do Bandeiras Empresarial" loading="lazy" decoding="async"></button>
-          <button class="abas__mini" type="button" data-i="3"><img width="2048" height="1536" src="https://media.dmove.com.br/clients/bandeiras/photos/IMG_5548.JPG.webp" alt="Evento realizado no Hangar do Bandeiras Empresarial" loading="lazy" decoding="async"></button>
-          <button class="abas__mini" type="button" data-i="4"><img width="1536" height="2048" src="https://media.dmove.com.br/clients/bandeiras/photos/IMG_5577.JPG.webp" alt="Detalhe do Hangar do Bandeiras Empresarial" loading="lazy" decoding="async"></button>
+          <button class="abas__mini is-ativa" type="button" data-i="0"><img width="1672" height="941" src="https://media.dmove.com.br/clients/bandeiras/photos/20B268B3-4E10-4F50-9CA7-A855CA0C07BE.PNG.webp" alt="Hangar do WTC Votorantim preparado para evento" loading="lazy" decoding="async"></button>
+          <button class="abas__mini" type="button" data-i="1"><img width="1672" height="941" src="https://media.dmove.com.br/clients/bandeiras/photos/849C70FA-D39B-451E-B8F2-E58C8BE6B9F6.PNG.webp" alt="Hangar do WTC Votorantim com montagem para evento corporativo" loading="lazy" decoding="async"></button>
+          <button class="abas__mini" type="button" data-i="2"><img width="1672" height="941" src="https://media.dmove.com.br/clients/bandeiras/photos/EE2FC11C-7D31-4448-A09B-44C7F22439A7.PNG.webp" alt="Ambiente amplo do Hangar do WTC Votorantim" loading="lazy" decoding="async"></button>
+          <button class="abas__mini" type="button" data-i="3"><img width="2048" height="1536" src="https://media.dmove.com.br/clients/bandeiras/photos/IMG_5548.JPG.webp" alt="Evento realizado no Hangar do WTC Votorantim" loading="lazy" decoding="async"></button>
+          <button class="abas__mini" type="button" data-i="4"><img width="1536" height="2048" src="https://media.dmove.com.br/clients/bandeiras/photos/IMG_5577.JPG.webp" alt="Detalhe do Hangar do WTC Votorantim" loading="lazy" decoding="async"></button>
           <button class="abas__mini" type="button" data-i="5"><img width="1672" height="941" src="https://media.dmove.com.br/clients/bandeiras/photos/Pavilhaao_Iluminado_com_Helicooptero_no_Lago.webp" alt="Pavilhão iluminado com helicóptero no lago" loading="lazy" decoding="async"></button>
           </div>
           <div class="abas__acao"><a class="btn btn--primario" href="#contato">Agende sua visita</a></div>
         </div>
       </div>
       <div class="abas__painel" role="tabpanel" id="espaco-arena" aria-labelledby="aba-espaco-arena" hidden>
-        <button class="abas__foto" type="button" aria-label="Ampliar foto: Espaço Arena"><img width="1024" height="632" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-espaco-arena-2.webp" alt="Espaço Arena ao entardecer, com degraus iluminados e a torre do Bandeiras ao fundo" loading="lazy" decoding="async"><span class="abas__lupa" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span></button>
+        <button class="abas__foto" type="button" aria-label="Ampliar foto: Espaço Arena"><img width="1024" height="632" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-espaco-arena-2.webp" alt="Espaço Arena ao entardecer, com degraus iluminados e a torre ao fundo" loading="lazy" decoding="async"><span class="abas__lupa" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span></button>
         <div class="abas__info">
           <p class="abas__contagem">04 / 07</p>
           <h3 class="abas__titulo">Espaço Arena</h3>
           <p class="abas__texto">Com planta livre e versátil, permite explorar feiras, exposições, ativações, lançamentos e confraternizações.</p>
           <div class="abas__miniaturas" style="--colunas:3">
-          <button class="abas__mini is-ativa" type="button" data-i="0"><img width="1024" height="632" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-espaco-arena-2.webp" alt="Espaço Arena ao entardecer, com degraus iluminados e a torre do Bandeiras ao fundo" loading="lazy" decoding="async"></button>
+          <button class="abas__mini is-ativa" type="button" data-i="0"><img width="1024" height="632" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-espaco-arena-2.webp" alt="Espaço Arena ao entardecer, com degraus iluminados e a torre ao fundo" loading="lazy" decoding="async"></button>
           <button class="abas__mini" type="button" data-i="1"><img width="1024" height="477" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-espaco-arena-1.webp" alt="Vista ampla do Espaço Arena ao pôr do sol" loading="lazy" decoding="async"></button>
           <button class="abas__mini" type="button" data-i="2"><img width="1024" height="684" src="https://media.dmove.com.br/clients/bandeiras/photos/arena-noturna.webp" alt="Espaço Arena à noite" loading="lazy" decoding="async"></button>
           </div>
@@ -219,7 +228,7 @@ import '../styles/form.css';
           <div class="abas__miniaturas" style="--colunas:3">
           <button class="abas__mini is-ativa" type="button" data-i="0"><img width="1600" height="900" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-galeria-wellness-2.webp" alt="Gramado à beira do rio com pergolado" loading="lazy" decoding="async"></button>
           <button class="abas__mini" type="button" data-i="1"><img width="1600" height="889" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-galeria-picnic-beira-rio.webp" alt="Área de piquenique à beira do rio, sob as árvores" loading="lazy" decoding="async"></button>
-          <button class="abas__mini" type="button" data-i="2"><img width="720" height="1280" src="https://media.dmove.com.br/clients/bandeiras/photos/SaveClip.App_828662504_18230203843323844_253735874072052305_n.webp" alt="Espaço Wellness do Bandeiras Empresarial" loading="lazy" decoding="async"></button>
+          <button class="abas__mini" type="button" data-i="2"><img width="720" height="1280" src="https://media.dmove.com.br/clients/bandeiras/photos/SaveClip.App_828662504_18230203843323844_253735874072052305_n.webp" alt="Espaço Wellness do WTC Votorantim" loading="lazy" decoding="async"></button>
           </div>
           <div class="abas__acao"><a class="btn btn--primario" href="#contato">Agende sua visita</a></div>
         </div>
@@ -237,7 +246,7 @@ import '../styles/form.css';
         <h2 class="titulo titulo--2linhas"><span class="titulo__linha">Uma estrutura completa</span> <span class="fecho">para negócios e experiências</span></h2>
       </div>
       <div class="revelar" data-atraso="1">
-        <p class="texto texto--2linhas"><span class="texto__linha">O Bandeiras Empresarial reúne infraestrutura, serviços e conveniência em um só lugar,</span> <span class="texto__linha">oferecendo praticidade para empresas, profissionais e organizadores de eventos.</span></p>
+        <p class="texto texto--2linhas"><span class="texto__linha">O WTC Votorantim reúne infraestrutura, serviços e conveniência em um só lugar,</span> <span class="texto__linha">oferecendo praticidade para empresas, profissionais e organizadores de eventos.</span></p>
       </div>
     </div>
     <ul class="diferenciais__grade">
@@ -282,7 +291,7 @@ import '../styles/form.css';
         <p>Localização estratégica em Votorantim, na região de Sorocaba</p>
       </li>
     </ul>
-    <p class="diferenciais__nota">*Consulte a disponibilidade e as condições de contratação com a equipe do Bandeiras Empresarial.</p>
+    <p class="diferenciais__nota">*Consulte a disponibilidade e as condições de contratação com a equipe do WTC Votorantim.</p>
   </div>
 </section>
 
@@ -295,7 +304,7 @@ import '../styles/form.css';
         <h2 class="titulo">Experiências automobilísticas e ativações <span class="fecho">para eventos corporativos</span></h2>
       </div>
       <div class="revelar" data-atraso="1">
-        <p class="texto">No Bandeiras, o automobilismo não está apenas no cenário. Ele pode fazer parte da programação do seu evento.</p>
+        <p class="texto">No WTC Votorantim, o automobilismo não está apenas no cenário. Ele pode fazer parte da programação do seu evento.</p>
         <p class="texto">O universo da alta performance se transforma em experiências que levam estratégia, liderança, colaboração, precisão e trabalho em equipe para além do discurso.</p>
       </div>
     </div>
@@ -324,7 +333,7 @@ import '../styles/form.css';
         <h2 class="titulo titulo--2linhas titulo--largo"><span class="titulo__linha">Gastronomia para acompanhar</span> <span class="fecho">sua programação</span></h2>
       </div>
       <div class="revelar" data-atraso="1">
-        <p class="texto">O Bandeiras Empresarial oferece opções gastronômicas variadas, de refeições completas a cafés, doces e lanches para acompanhar sua programação.</p>
+        <p class="texto">O WTC Votorantim oferece opções gastronômicas variadas, de refeições completas a cafés, doces e lanches para acompanhar sua programação.</p>
       </div>
     </div>
     <div class="gastro">
@@ -332,7 +341,7 @@ import '../styles/form.css';
       <div class="gastro__texto">
         <span class="gastro__num">01</span>
         <h3 class="gastro__nome">Restaurante Panapaná</h3>
-        <p class="texto">Restaurante com vista panorâmica, TV, ambientes climatizados e acessíveis. O cardápio variado combina qualidade e sabor para tornar as refeições no Bandeiras Empresarial ainda mais agradáveis.</p>
+        <p class="texto">Restaurante com vista panorâmica, TV, ambientes climatizados e acessíveis. O cardápio variado combina qualidade e sabor para tornar as refeições no WTC Votorantim ainda mais agradáveis.</p>
       </div>
       <div class="gastro__fotos" data-n="6">
         <button class="gastro__foto" type="button" aria-label="Ampliar foto: Buffet quente do restaurante com cubas de comida"><img width="1600" height="1067" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-gastronomia-2.webp" alt="Buffet quente do restaurante com cubas de comida" loading="lazy" decoding="async"></button>
@@ -350,7 +359,7 @@ import '../styles/form.css';
         <p class="texto">Um espaço para aproveitar cafés, doces e produtos tradicionais da marca durante a rotina ou nos intervalos do evento.</p>
       </div>
       <div class="gastro__fotos" data-n="3">
-        <button class="gastro__foto" type="button" aria-label="Ampliar foto: Casa Bauducco no Bandeiras Empresarial"><img width="640" height="1136" src="https://media.dmove.com.br/clients/bandeiras/photos/SaveClip.App_495483522_1173977494471836_3532129222388870722_n.webp" alt="Casa Bauducco no Bandeiras Empresarial" loading="lazy" decoding="async"></button>
+        <button class="gastro__foto" type="button" aria-label="Ampliar foto: Casa Bauducco no WTC Votorantim"><img width="640" height="1136" src="https://media.dmove.com.br/clients/bandeiras/photos/SaveClip.App_495483522_1173977494471836_3532129222388870722_n.webp" alt="Casa Bauducco no WTC Votorantim" loading="lazy" decoding="async"></button>
         <button class="gastro__foto" type="button" aria-label="Ampliar foto: Cafés e doces da Casa Bauducco"><img width="1440" height="1800" src="https://media.dmove.com.br/clients/bandeiras/photos/SaveClip.App_488580919_17846889813444890_5809264882453101208_n.webp" alt="Cafés e doces da Casa Bauducco" loading="lazy" decoding="async"></button>
         <button class="gastro__foto" type="button" aria-label="Ampliar foto: Produtos tradicionais da Casa Bauducco"><img width="1080" height="1080" src="https://media.dmove.com.br/clients/bandeiras/photos/SaveClip.App_486177487_17844803805444890_4083942676299757964_n.webp" alt="Produtos tradicionais da Casa Bauducco" loading="lazy" decoding="async"></button>
       </div>
@@ -362,7 +371,7 @@ import '../styles/form.css';
         <p class="texto">Ambiente ideal para pausas para o café, conversas e momentos de interação entre os participantes.</p>
       </div>
       <div class="gastro__fotos" data-n="3">
-        <button class="gastro__foto" type="button" aria-label="Ampliar foto: Café Networking no Bandeiras Empresarial"><img width="1080" height="1350" src="https://media.dmove.com.br/clients/bandeiras/photos/SaveClip.App_710373017_18059236079714591_7934848976766482679_n.webp" alt="Café Networking no Bandeiras Empresarial" loading="lazy" decoding="async"></button>
+        <button class="gastro__foto" type="button" aria-label="Ampliar foto: Café Networking no WTC Votorantim"><img width="1080" height="1350" src="https://media.dmove.com.br/clients/bandeiras/photos/SaveClip.App_710373017_18059236079714591_7934848976766482679_n.webp" alt="Café Networking no WTC Votorantim" loading="lazy" decoding="async"></button>
         <button class="gastro__foto" type="button" aria-label="Ampliar foto: Pausa para o café no Café Networking"><img width="1080" height="1350" src="https://media.dmove.com.br/clients/bandeiras/photos/SaveClip.App_720474948_18060084020714591_2172285641139343689_n.webp" alt="Pausa para o café no Café Networking" loading="lazy" decoding="async"></button>
         <button class="gastro__foto" type="button" aria-label="Ampliar foto: Ambiente de interação do Café Networking"><img width="1080" height="1350" src="https://media.dmove.com.br/clients/bandeiras/photos/SaveClip.App_705567742_18057440393714591_3462758958620316627_n.webp" alt="Ambiente de interação do Café Networking" loading="lazy" decoding="async"></button>
       </div>
@@ -376,7 +385,7 @@ import '../styles/form.css';
       <div class="gastro__fotos" data-n="3">
         <button class="gastro__foto" type="button" aria-label="Ampliar foto: Alameda coberta com mesas e plantas"><img width="1600" height="900" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-galeria-alameda-2.webp" alt="Alameda coberta com mesas e plantas" loading="lazy" decoding="async"></button>
         <button class="gastro__foto" type="button" aria-label="Ampliar foto: Alameda com lojas, mesas e vasos de palmeira"><img width="1600" height="900" src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-galeria-alameda-1.webp" alt="Alameda com lojas, mesas e vasos de palmeira" loading="lazy" decoding="async"></button>
-        <button class="gastro__foto" type="button" aria-label="Ampliar foto: Oakberry no Bandeiras Empresarial"><img width="1080" height="1920" src="https://media.dmove.com.br/clients/bandeiras/photos/SaveClip.App_870165756_18483346462117178_6937509954415994820_n.webp" alt="Oakberry no Bandeiras Empresarial" loading="lazy" decoding="async"></button>
+        <button class="gastro__foto" type="button" aria-label="Ampliar foto: Oakberry no WTC Votorantim"><img width="1080" height="1920" src="https://media.dmove.com.br/clients/bandeiras/photos/SaveClip.App_870165756_18483346462117178_6937509954415994820_n.webp" alt="Oakberry no WTC Votorantim" loading="lazy" decoding="async"></button>
       </div>
     </article>
     </div>
@@ -462,7 +471,7 @@ import '../styles/form.css';
     <div class="cabeca-secao">
       <div class="revelar">
         <p class="eyebrow">Depoimentos</p>
-        <h2 class="titulo">Confira as avaliações <span class="fecho">de quem já esteve no Bandeiras Empresarial</span></h2>
+        <h2 class="titulo">Confira as avaliações <span class="fecho">de quem já esteve no WTC Votorantim</span></h2>
       </div>
       <div class="nota-google revelar" data-atraso="1">
         <p class="nota-google__valor">4,7 <span class="estrelas" role="img" aria-label="Nota 4,7 de 5"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .8-4.4 4.1 1.1 5.9L10 15l-5.3 2.8 1.1-5.9L1.4 7.8l6-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .8-4.4 4.1 1.1 5.9L10 15l-5.3 2.8 1.1-5.9L1.4 7.8l6-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .8-4.4 4.1 1.1 5.9L10 15l-5.3 2.8 1.1-5.9L1.4 7.8l6-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .8-4.4 4.1 1.1 5.9L10 15l-5.3 2.8 1.1-5.9L1.4 7.8l6-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .8-4.4 4.1 1.1 5.9L10 15l-5.3 2.8 1.1-5.9L1.4 7.8l6-.8z"/></svg></span></p>
@@ -496,7 +505,7 @@ import '../styles/form.css';
     <div class="cabeca-secao cabeca-secao--centro">
       <div class="revelar">
         <p class="eyebrow">Galeria</p>
-        <h2 class="titulo titulo--2linhas"><span class="titulo__linha">Explore os ambientes</span> <span class="fecho">do Bandeiras</span></h2>
+        <h2 class="titulo titulo--2linhas"><span class="titulo__linha">Explore os ambientes</span> <span class="fecho">do WTC Votorantim</span></h2>
       </div>
       <div class="revelar" data-atraso="1">
         <p class="texto">Descubra como cada espaço pode fazer parte da sua próxima programação corporativa.</p>
@@ -519,7 +528,7 @@ import '../styles/form.css';
         <button type="button" class="galeria__item" style="--r:1.333" aria-label="Ampliar foto: Galpão da Scuderia Bandeiras com carros de competição"><img src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-galeria-scuderia.webp" alt="Galpão da Scuderia Bandeiras com carros de competição" width="1600" height="1200" loading="lazy" decoding="async"></button>
       </div>
       <div class="galeria__linha">
-        <button type="button" class="galeria__item" style="--r:0.750" aria-label="Ampliar foto: Grupo reunido em evento no Bandeiras"><img src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-galeria-evento-7.webp" alt="Grupo reunido em evento no Bandeiras" width="639" height="852" loading="lazy" decoding="async"></button>
+        <button type="button" class="galeria__item" style="--r:0.750" aria-label="Ampliar foto: Grupo reunido em evento no WTC Votorantim"><img src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-galeria-evento-7.webp" alt="Grupo reunido em evento no WTC Votorantim" width="639" height="852" loading="lazy" decoding="async"></button>
         <button type="button" class="galeria__item" style="--r:1.778" aria-label="Ampliar foto: Lounge do Espaço Motor com poltronas brancas e telão"><img src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-espaco-motor-2.webp" alt="Lounge do Espaço Motor com poltronas brancas e telão" width="1024" height="576" loading="lazy" decoding="async"></button>
         <button type="button" class="galeria__item" style="--r:0.810" aria-label="Ampliar foto: Ativação com carros de corrida e globos espelhados"><img src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-galeria-evento-5.webp" alt="Ativação com carros de corrida e globos espelhados" width="1088" height="1344" loading="lazy" decoding="async"></button>
         <button type="button" class="galeria__item" style="--r:0.810" aria-label="Ampliar foto: Convidadas ao lado de carro clássico em evento"><img src="https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-galeria-evento-3.webp" alt="Convidadas ao lado de carro clássico em evento" width="1088" height="1344" loading="lazy" decoding="async"></button>
@@ -554,7 +563,7 @@ import '../styles/form.css';
       </address>
     </div>
     <div class="local__mapa revelar" data-atraso="1">
-      <iframe src="https://www.google.com/maps?q=Av.%20Ireno%20da%20Silva%20Ven%C3%A2ncio%2C%20199%20-%20Protestantes%2C%20Votorantim%20-%20SP%2C%2018111-100&amp;output=embed" title="Mapa com a localização do Bandeiras Empresarial em Votorantim" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <iframe src="https://www.google.com/maps?q=Av.%20Ireno%20da%20Silva%20Ven%C3%A2ncio%2C%20199%20-%20Protestantes%2C%20Votorantim%20-%20SP%2C%2018111-100&amp;output=embed" title="Mapa com a localização do WTC Votorantim em Votorantim" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     </div>
   </div>
 </section>
@@ -576,7 +585,7 @@ import '../styles/form.css';
 
 </main>
 
-<Rodape />
+<Rodape logo={logo} nome={marca} />
 </Base>
 
 <script>
