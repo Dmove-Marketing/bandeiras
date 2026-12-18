@@ -9,7 +9,7 @@ import '../styles/bandeiras-base.css';
 import '../styles/form.css';
 import '../styles/wtc.css';
 
-const FOTO = 'https://media.dmove.com.br/clients/bandeiras/photos/bandeiras-corporativo-espaco-arena-2.webp';
+const FOTO = '/images/wtc/wtc-votorantim-fachada.webp';
 const logo = { src: '/images/wtc/wtc-votorantim-horizontal-branco.svg?v=2', width: 780, height: 107 };
 const marca = 'World Trade Center Votorantim';
 const endereco = 'Av. Ireno da Silva Venâncio, 199 - Protestantes, Votorantim - SP, 18111-100';
@@ -25,7 +25,7 @@ const redes = [
 
 <Base
   title="Bio | World Trade Center Votorantim"
-  description="Bandeiras agora é WTC Votorantim. Redes sociais, localização e solicitação de orçamento."
+  description="O seu evento no WTC Votorantim. Um ecossistema de negócios e experiências."
   ogImage={FOTO}
   canonical="https://eventos.bandeirasempresarial.com.br/bio/"
   theme="light"
@@ -44,12 +44,13 @@ const redes = [
 
 <main class="wtc">
   <header class="wtc__capa">
-    <img class="wtc__foto" src={FOTO} width="1024" height="632" alt="Espaço Arena ao entardecer, com a torre ao fundo" fetchpriority="high" decoding="async" />
+    <img class="wtc__foto" src={FOTO} width="1686" height="933" alt="Fachada do World Trade Center Votorantim ao entardecer" fetchpriority="high" decoding="async" />
     <img class="wtc__logo" src={logo.src} width={logo.width} height={logo.height} alt={marca} />
   </header>
   <div class="wtc__conteudo">
     <h1 class="wtc__titulo">Bandeiras agora é <span>WTC Votorantim</span></h1>
-    <p class="wtc__texto">Um ecossistema de negócios, eventos e experiências.</p>
+    <p class="wtc__texto">O seu evento no WTC Votorantim. Um ecossistema de negócios e experiências.</p>
+    <p class="wtc__texto">Siga <a href="https://www.instagram.com/wtc.votorantim/" target="_blank" rel="noopener"><strong>@wtc.votorantim</strong></a> para acompanhar as novidades e os acontecimentos.</p>
 
     <ul class="bio__redes">
       {redes.map((r) => (
